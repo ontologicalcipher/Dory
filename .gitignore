@@ -12,3 +12,17 @@ build/
 **/build/
 *.jks
 *.keystore
+
+# Python & local Dory runtime artifacts
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+checkpoints/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
