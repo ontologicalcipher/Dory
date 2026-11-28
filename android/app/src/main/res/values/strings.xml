@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Horus</string>
+    <string name="app_name">Dory Control Center</string>
     <string name="terminal_service_channel_name">Terminal sessions</string>
     <string name="terminal_service_channel_description">Keeps Horus terminal sessions and toolchain work available while another app is visible.</string>
     <string name="terminal_service_title">Horus terminal runtime active</string>

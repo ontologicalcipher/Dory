@@ -181,7 +181,7 @@ export function MetroHomeScreen({githubAccount, user, onOpenUser, accountIntro, 
       <ScrollView contentContainerStyle={styles.content}>
         <BrandHeader
           eyebrow=""
-          title="HORUS"
+          title="DORY CONTROL CENTER"
           meta={null}
           action={onOpenSettings === undefined ? undefined : (
             <Pressable
@@ -262,7 +262,7 @@ export function MetroHomeScreen({githubAccount, user, onOpenUser, accountIntro, 
           </View>
 
           <View testID="metro-harnesses">
-            <Text style={styles.sectionLabel}>OPEN A SESSION</Text>
+            <Text style={styles.sectionLabel}>WORKSPACE LAUNCHER</Text>
             <View style={styles.toolRow}>
               <AppTile logo="claude" title="Claude Code" onPress={() => onOpen({title: 'Claude Code', eyebrow: 'AI WORKBENCH', command: buildZshCommand('claude'), toolchain: 'claude'})} />
               <AppTile logo="codex" title="Codex" onPress={() => onOpen({title: 'Codex', eyebrow: 'AI WORKBENCH', command: buildZshCommand('codex'), toolchain: 'codex'})} />
