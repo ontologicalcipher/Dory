@@ -1,0 +1,18 @@
+*.iml
+.gradle/
+local.properties
+build/
+app/build/
+
+# Local Android build configuration
+local.properties
+build/
+app/build/
+.gradle/
+.kotlin/
+build.log
+
+# Local secrets
+.env
+*.jks
+*.keystore

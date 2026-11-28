@@ -1,0 +1,14 @@
+node_modules/
+**/node_modules/
+.env
+**/.env
+local.properties
+**/local.properties
+.gradle/
+**/.gradle/
+.kotlin/
+**/.kotlin/
+build/
+**/build/
+*.jks
+*.keystore
